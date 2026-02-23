@@ -125,6 +125,14 @@ header nav .button:hover{
     margin-top: -100px;
 }
 
+.search .title{
+    font-size: 32px;
+    font-weight: 500px;
+}
+
+.search-sides{
+    display: flex;
+}
 /* Responsividade*/
 
 header .menu{
