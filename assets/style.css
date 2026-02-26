@@ -97,6 +97,14 @@ header nav .button:hover{
     padding-bottom: 150px;
 }
 
+.hero h1 {
+    font-family: 'Calistoga';
+    font-size: 72px;
+    line-height: 74px;
+    margin-top: 50px;
+}
+
+
 .hero p{
     font-size: 20px;
     line-height: 26px;
@@ -203,9 +211,7 @@ header nav .button:hover{
 }
 
 
-.product-item .photo{
-    
-    
+.product-item .photo{  
     background-color: #2B2B2B;
     text-align: center;
     padding-top: 30px;
@@ -217,8 +223,8 @@ header nav .button:hover{
 
 .product-item .info{
     padding: 60px 30px 30px 30px;
-    background-color: 1f1f1f;
-    margin-top: -30px;
+    background-color: #1f1f1f;
+    margin-top: -50px;
 }
 .product-item .product-category{
     font-size: 18px;
@@ -239,6 +245,33 @@ header nav .button:hover{
     font-weight : bold;
 }
 
+
+/* FOOTER */
+footer {
+    background-color: #1F1F1F;
+}
+
+footer .container {
+    padding-top: 80px;
+    padding-bottom: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer .copyrights {
+    font-size: 24px;
+    color: #5F5F5F;
+}
+
+footer .copyrights a {
+    color: #5F5F5F;
+    text-decoration: none;
+}
+
+footer .copyrights a:hover {
+    text-decoration: underline;
+}
 
 
 /* Responsividade*/
@@ -312,6 +345,11 @@ header .menu-icon div{
 
     .products-grid{
         grid-template-columns: repeat(2, 1fr);
+    }
+
+    footer .container{
+        flex-direction: column;
+        gap: 40px;
     }
 }
 @media (max-width: 500px){
